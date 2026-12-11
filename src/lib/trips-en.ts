@@ -4042,15 +4042,15 @@ or similar. lodging, beach clubs and other services may be replaced with equival
     destination: "Atacama, Chile + Salar de Uyuni, Bolivia",
     dates: "march 10–18, 2027",
     duration: "9 days",
-    priceDisplay: "R$ 7,350",
-    priceInstallments: "5% discount on pix · up to 10x interest-free on credit card",
+    priceDisplay: "R$ 7,600",
+    priceInstallments: "5% discount on pix · credit card up to 10x interest-free · installment pix, with the last payment before departure · boleto in up to 3 payments (dec, jan and feb)",
     tagline:
       "9 days between the driest desert in the world and the biggest mirror of the sky",
     description:
       "9 days between Chile and Bolivia. the trip starts in Atacama, among colorful valleys, geysers, lagoons and starry skies. then it crosses the border in a 4x4 over the bolivian altiplano to the Salar de Uyuni. when conditions cooperate, the water turns the salt flat into a giant mirror of the sky. a group of 12 girls.",
     whatsappMessage:
       "Hi Julia! I just read the material about the Atacama + Uyuni trip (march 10–18, 2027) and I want to secure my spot :)",
-    paymentMethods: ["pix", "credit card"],
+    paymentMethods: ["pix", "boleto", "credit card"],
     included: [
       "Calama–San Pedro transfer, round trip",
       "5 nights in San Pedro with breakfast",
@@ -4163,7 +4163,7 @@ or similar. lodging, beach clubs and other services may be replaced with equival
       {
         question: "how does payment work?",
         answer:
-          "R$ 7,350 per person. 5% discount on pix; credit card up to 10x interest-free; with installment pix, the last installment must be paid before departure.",
+          "R$ 7,600 per person. we accept pix, boleto or credit card. boleto must be fully paid by february (the month before the trip), so it can be split into up to 3 payments: december, january and february. 5% discount on pix; credit card up to 10x interest-free; with installment pix, the last installment must be paid before departure.",
       },
       {
         question: "what's the cancellation policy?",

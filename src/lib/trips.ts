@@ -4800,10 +4800,10 @@ ou similar. hospedagens, beach clubs e demais serviços podem ser substituídos 
     dateForSort: "2027-03-10",
     dateForSortEnd: "2027-03-18",
     duration: "9 dias",
-    priceDisplay: "R$ 7.350",
-    priceValue: 7350,
+    priceDisplay: "R$ 7.600",
+    priceValue: 7600,
     national: false,
-    priceInstallments: "5% de desconto no pix · parcelamento em até 10x sem juros no crédito",
+    priceInstallments: "5% de desconto no pix · cartão em até 10x sem juros · pix parcelado, com a última parcela antes do embarque · boleto em até 3x (dez, jan e fev)",
     agency: "Giovana Gentil",
     tagline:
       "9 dias entre o deserto mais árido do mundo e o maior espelho do céu",
@@ -4811,7 +4811,7 @@ ou similar. hospedagens, beach clubs e demais serviços podem ser substituídos 
       "9 dias entre o Chile e a Bolívia. a viagem começa no Atacama, entre vales coloridos, gêiseres, lagunas e céu estrelado. depois, cruza a fronteira em 4x4 pelo altiplano boliviano até o Salar de Uyuni. quando as condições colaboram, a água transforma o salar num espelho gigante do céu. grupo de 12 meninas.",
     whatsappMessage:
       "Oi Julia! Acabei de ler o material sobre a viagem Atacama + Uyuni (10 a 18 de março de 2027) e quero garantir minha vaga :)",
-    paymentMethods: ["pix", "cartão de crédito"],
+    paymentMethods: ["pix", "boleto", "cartão de crédito"],
     included: [
       "traslado Calama–San Pedro, ida e volta",
       "5 noites em San Pedro com café da manhã",
@@ -4924,7 +4924,7 @@ ou similar. hospedagens, beach clubs e demais serviços podem ser substituídos 
       {
         question: "como funciona o pagamento?",
         answer:
-          "R$ 7.350 por pessoa. 5% de desconto no pix; cartão em até 10x sem juros; no pix parcelado, a última parcela deve anteceder o embarque.",
+          "R$ 7.600 por pessoa. aceitamos pix, boleto ou cartão. o boleto precisa estar quitado até fevereiro (mês anterior à viagem), então dá pra parcelar em até 3x: dezembro, janeiro e fevereiro. 5% de desconto no pix; cartão de crédito em até 10x sem juros; no pix parcelado, a última parcela deve anteceder o embarque.",
       },
       {
         question: "qual a política de cancelamento?",
